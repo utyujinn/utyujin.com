@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>utyujinn</title>
+<link rel="icon" href="icon.jpg" type="image/jpeg">
+<style>
+:root{--bg:#eef4ff;--card:#fff;--fg:#14213d;--sub:#5b6785;--ac:#3b82f6}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#1a2438;--fg:#e8eeff;--sub:#9aa8c7}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif}
+main{max-width:440px;margin:0 auto;padding:40px 16px 60px}
+header{text-align:center;margin-bottom:28px}
+header img{width:96px;height:96px;border-radius:20px;image-rendering:pixelated}
+h1{margin:12px 0 0;font-size:24px}
+.c{display:block;box-sizing:border-box;width:100%;text-align:left;font:inherit;cursor:pointer;background:var(--card);color:inherit;border:2px solid transparent;border-radius:12px;padding:12px 16px;margin:10px 0;text-decoration:none}
+.c:hover,.c:focus-visible{border-color:var(--ac)}
+.c b{display:block}
+.c span{font-size:13px;color:var(--sub)}
+.sub{margin-left:28px;width:calc(100% - 28px)}
+</style>
+</head>
+<body>
+<main>
+<header><img src="icon.jpg" alt=""><h1>utyujinn</h1></header>
+<a class="c" href="https://x.com/nktssbat" rel="me noopener"><b>X</b><span>@nktssbat</span></a>
+<a class="c sub" href="https://utyujinn.github.io/x-archive-viewer/" rel="me noopener"><b>過去のツイート</b><span>X のアーカイブを読めるページ</span></a>
+<a class="c" href="https://github.com/utyujinn" rel="me noopener"><b>GitHub</b><span>utyujinn</span></a>
+<a class="c" href="https://note.com/utyujinn" rel="me noopener"><b>note</b><span>unia</span></a>
+<a class="c" href="https://www.youtube.com/@utyujinn" rel="me noopener"><b>YouTube</b><span>うにゃ</span></a>
+<a class="c" href="https://qiita.com/unia" rel="me noopener"><b>Qiita</b><span>unia</span></a>
+<button class="c" type="button" data-copy="utyujinn"><b>Discord</b><span>utyujinn(押すとコピー)</span></button>
+<a class="c" href="https://utyujin.booth.pm/" rel="me noopener"><b>BOOTH</b><span>utyujin</span></a>
+</main>
+<script>
+document.querySelector('[data-copy]').addEventListener('click', async e => {
+  const b = e.currentTarget, s = b.querySelector('span');
+  try { await navigator.clipboard.writeText(b.dataset.copy); s.textContent = 'コピーしました: ' + b.dataset.copy; }
+  catch { s.textContent = b.dataset.copy; }
+});
+</script>
+</body>
+</html>
